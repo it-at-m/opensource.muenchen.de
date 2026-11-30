@@ -1,8 +1,8 @@
 ---
 Source: SNow
 title: QGIS
-developer: null
 developerlink: https://www.qgis.org
+code: https://github.com/qgis/QGIS
 licensingmodel: open source
 license: GPL-2.0
 logo: /logo/320px-QGIS_logo_2017.svg.png
