@@ -5,6 +5,7 @@ code: https://github.com/it-at-m/Parkhausradar
 codelinktext: github.com/it-at-m Parkhausradar
 licensingmodel: open source
 license: MIT
+linkapplication: https://parkhausradar.muenchen.de/
 logo: /inhouse/parkhausradar_logo.png
 tags:
 - application
