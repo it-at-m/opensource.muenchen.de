@@ -43,7 +43,7 @@ Die Landeshauptstadt München setzt SBOMs ein, um die Sicherheit in der Software
 
 Bei eigen-entwickelter Software wird bei der LHM das [CycloneDX](https://cyclonedx.org/)-Format verwendet.
 
-Die [RefArch](https://refarch.oss.muenchen.de/cross-cutting-concepts/security.html) stellt hierfür standardisierte Mechanismen bereit: In allen Vorlagen (z. B. Java- und NodeJS-basierten Templates sowie dem API-Gateway) wird automatisch eine SBOM erzeugt und über einen standardisierten Endpunkt (/actuator/sbom/application) bereitgestellt.
+Die [RefArch](https://refarch.oss.muenchen.de/cross-cutting-concepts/security.html) stellt hierfür standardisierte Mechanismen bereit: In allen Vorlagen (z. B. Java- und NodeJS-basierten Templates sowie dem API-Gateway) wird automatisch eine SBOM erzeugt und über einen standardisierten Endpunkt (`/actuator/sbom/application` z.B. für [riski](https://riski.muenchen.de/actuator/sbom/application)) bereitgestellt.
 Dies erleichtert zwar die Sicherheitsbewertung, birgt aber auch Risiken, wenn etwa SBOMs in nicht-öffentlichen Projekten unbeabsichtigt vertrauliche Informationen offenlegen. Deshalb wird empfohlen, bei nicht öffentlichen oder sicherheitskritischen Anwendungen die externe Sichtbarkeit des SBOM-Endpunkts zu deaktivieren.
 
 ### Automatisierte Tests

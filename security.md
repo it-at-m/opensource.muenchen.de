@@ -44,7 +44,7 @@ The City of Munich uses SBOMs to specifically improve security in the software s
 For software developed in-house, LHM uses the [CycloneDX](https://cyclonedx.org/) format.
 
 The [RefArch](https://refarch.oss.muenchen.de/cross-cutting-concepts/security.html) provides standardized mechanisms for this purpose:  
-In all templates (e.g., Java- and NodeJS-based templates as well as the API gateway), an SBOM is automatically generated and made available via a standardized endpoint (/actuator/sbom/application).  
+In all templates (e.g., Java- and NodeJS-based templates as well as the API gateway), an SBOM is automatically generated and made available via a standardized endpoint (`/actuator/sbom/application` e.g. for [riski](https://riski.muenchen.de/actuator/sbom/application)).
 While this facilitates security assessment, it also carries risks if SBOMs in non-public projects inadvertently disclose sensitive information.  
 Therefore, it is recommended to disable external visibility of the SBOM endpoint in non-public or security-critical applications.
 
