@@ -6,6 +6,7 @@ codelinktext: github.com/it-at-m riski
 licensingmodel: open source
 license: MIT
 logo: /inhouse/riski_logo.png
+linkapplication: https://riski.muenchen.de
 tags:
 - application
 - eigenentwicklung
