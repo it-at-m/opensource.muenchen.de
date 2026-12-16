@@ -23,12 +23,18 @@ Der im März 2020 gewählte Stadtrat hat am 05. Mai 2021 beschlossen:
 
 <small>(siehe [Beschluss Öffentliche Sitzung der Vollversammlung vom 05. Mai 2021 zu TOP A 23 ö](https://risi.muenchen.de/risi/dokument/v/6596679))</small>
 
-Open Source ist in die am 11.11.2020 vom Stadtrat verabschiedete [strategische Ausrichtung der IT der LHM](https://risi.muenchen.de/risi/dokument/v/6229564) integriert.
 
-> **3.6. Die IT der LHM setzt priorisiert Open Source-Lösungen ein, wenn wirtschaftlich und technologisch oder strategisch sinnvoll.**
-> Wenn wirtschaftlich und technologisch oder strategisch sinnvoll, setzt die LHM priorisiert Open Source-Lösungen ein, um insbesondere Firmenabhängigkeiten zu vermeiden.
-> Die LHM verfolgt diesen Ansatz sowohl im Anwendungs- als auch im Infrastruktur-Bereich.
-> Die IT der LHM stellt Eigenentwicklungen, die frei von Rechten Dritter sind, als Open Source der Community zur Verfügung.
+### Digitalisierungsstrategie
+
+[Digitalisierungsstrategie der Landeshauptstadt München 2026](https://risi.muenchen.de/risi/dokument/v/10028210) legt unter _3.4 Digitale Souveränität_ __Strategische Ziele__ fest:
+
+> #### Wir setzen auf Open Source und offene Standards  
+> Bei Auswahl, Nutzung und Weiterentwicklung digitaler Technologien setzen wir gezielt auf Open-Source-Software, offene Standards und souveräne Lösungen, um Abhängigkeiten zu begrenzen und langfristige Wechselmöglichkeiten zu erhalten.
+> #### Wir stärken das europäische digitale Ökosystem  
+> Als größte Kommune Deutschlands bringen wir unsere Nachfragemacht ein, priorisieren im Rahmen unserer Möglichkeiten europäische Lösungen und beteiligen uns an gemeinsamer Beschaffung und offener Zusammenarbeit, um das digitale Ökosystem in Europa zu stärken.
+Digitale Souveränität sichert die langfristige Handlungsfähigkeit und Resilienz der Stadtverwaltung
+
+### Übergeordnete
 
 Auch das [Bayerisches Digitalgesetz – BayDiG Art. 3 Abs.4 Satz 1](https://www.gesetze-bayern.de/Content/Document/BayDiG-3) 
 

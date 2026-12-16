@@ -25,17 +25,26 @@ The city council elected in March 2020 decided on May 5, 2021:
 
 > The City of Munich will implement software developed in-house as open source solutions, taking into account all relevant and legal factors, and will prioritize the procurement of open source solutions wherever technically and financially feasible.
 
-Open source is integrated into the [strategic IT direction of the City of Munich](https://risi.muenchen.de/risi/dokument/v/6229564), which was adopted by the City Council on November 11, 2020.
 
-> **3.6. Die IT der LHM setzt priorisiert Open Source-Lösungen ein, wenn wirtschaftlich und technologisch oder strategisch sinnvoll.**
-> Wenn wirtschaftlich und technologisch oder strategisch sinnvoll, setzt die LHM priorisiert Open Source-Lösungen ein, um insbesondere Firmenabhängigkeiten zu vermeiden.
-> Die LHM verfolgt diesen Ansatz sowohl im Anwendungs- als auch im Infrastruktur-Bereich.
-> Die IT der LHM stellt Eigenentwicklungen, die frei von Rechten Dritter sind, als Open Source der Community zur Verfügung.
+### Digitalization Strategy
 
-> **3.6 LHM IT prioritizes the use of open source solutions when economically and technologically or strategically appropriate.**
-> If economically and technologically or strategically sensible, LHM prioritizes the use of open source solutions, in particular to avoid company dependencies.
-> LHM pursues this approach in both the application and infrastructure areas.
-> LHM's IT makes proprietary developments that are free of third-party rights available to the community as open source.
+[Digitalization Strategy of the City of Munich 2026](https://risi.muenchen.de/risi/dokument/v/10028210) sets out __Strategic Goals__ under _3.4 Digital Sovereignty_:
+
+
+> #### Wir setzen auf Open Source und offene Standards  
+> Bei Auswahl, Nutzung und Weiterentwicklung digitaler Technologien setzen wir gezielt auf Open-Source-Software, offene Standards und souveräne Lösungen, um Abhängigkeiten zu begrenzen und langfristige Wechselmöglichkeiten zu erhalten.
+> #### Wir stärken das europäische digitale Ökosystem  
+> Als größte Kommune Deutschlands bringen wir unsere Nachfragemacht ein, priorisieren im Rahmen unserer Möglichkeiten europäische Lösungen und beteiligen uns an gemeinsamer Beschaffung und offener Zusammenarbeit, um das digitale Ökosystem in Europa zu stärken.
+Digitale Souveränität sichert die langfristige Handlungsfähigkeit und Resilienz der Stadtverwaltung
+
+
+> #### We are committed to open source and open standards  
+> When selecting, using, and further developing digital technologies, we specifically rely on open-source software, open standards, and sovereign solutions to limit dependencies and ensure long-term flexibility.
+> #### We are strengthening the European digital ecosystem  
+> As Germany’s largest municipality, we leverage our purchasing power, prioritize European solutions to the extent possible, and participate in joint procurement and open collaboration to strengthen the digital ecosystem in Europe.
+Digital sovereignty ensures the city administration’s long-term capacity to act and its resilience
+
+### Overarching
 
 The [Bavarian Digital Act - BayDiG Art. 3 Para. 4 Sentence 1](https://www.gesetze-bayern.de/Content/Document/BayDiG-3) 
 
